@@ -1,65 +1,318 @@
 <!DOCTYPE html>
-<html lang="ja">
+<html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>家を建てよう - Japanese House Building Project</title>
-    <style>
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
-            text-align: center;
-            padding: 40px 20px;
-        }
-        
-        h1 {
-            font-size: 2.5rem;
-            margin-bottom: 40px;
-        }
-        
-        .links {
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            gap: 15px;
-        }
-        
-        .link-item {
-            display: block;
-            padding: 10px;
-            font-size: 1.1rem;
-        }
-    </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>家具メッセ 2026: furniture maker comparison</title>
+<meta name="description" content="Phone-friendly comparison of furniture makers at the Makuhari Messe furniture fair, Dec 2026">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="container">
-        <h1>家を建てよう</h1>
-        
-        <div class="links">
-            <a href="goals.html" class="link-item">
-                <span class="emoji">🎯</span>
-                プロジェクトの目標と要件
-            </a>
-            
-            <a href="japan-house-building-guide.html" class="link-item">
-                <span class="emoji">📚</span>
-                日本の家づくりガイド
-            </a>
-            
-            <a href="builder-evaluation-list.html" class="link-item">
-                <span class="emoji">🏗️</span>
-                ビルダー評価リスト
-            </a>
+<nav class="topnav" aria-label="Main">
+  <a href="index.html">家具メッセ</a>
+  <a href="index.html#makers">Makers</a>
+  <a href="index.html#checklist">Checklist</a>
+  <a href="index.html#event">Event</a>
+</nav>
+<main>
+<h1>家具メッセ 2026 <span class="jp">furniture maker notes</span></h1>
+<p class="small">What we're buying: <b>sofa</b>, <b>dining table set</b>, <b>bed</b> (frame + mattress), <b>counter chairs</b>. Nice to have: reading chair, side table.</p>
 
-            <a href="local-builders-chiba.html" class="link-item">
-                <span class="emoji">🏘️</span>
-                地元・地域工務店（千葉県）
-            </a>
+<section id="event" class="box event">
+<h2 style="margin-top:4px">Event quick info</h2>
+<dl>
+<dt>What</dt><dd>家具メッセバザール in 幕張メッセ</dd>
+<dt>Dates</dt><dd>Fri 4 – Sun 6 Dec 2026</dd>
+<dt>Hours</dt><dd>10:00–19:00 (Fri until 18:00)</dd>
+<dt>Where</dt><dd>Makuhari Messe, International Exhibition Hall 9. ※ = 2nd venue, by free shuttle bus (every 25 min Sat/Sun)</dd>
+<dt>Parking</dt><dd>幕張メッセ大駐車場. Free ticket if you buy something.</dd>
+<dt>Bring</dt><dd>Printed floor plan (paper) and competitor quotes.</dd>
+</dl>
+<a class="btn" href="https://kagumesse-uketsuke.com/makuhari202612/?afe=ID001">Free invitation registration</a>
+<a class="btn secondary" href="https://www.kanetaya.com/makuhari_messe/?afe=ID001">Official brochure / exhibitors</a>
+<p class="small">Fair perks: free delivery &amp; setup, free storage up to 1 year, own warranty up to 3 years, 0% instalments, old furniture taken away, outlet corner.</p>
+</section>
 
-            <a href="portfolio-reference-guide.html" class="link-item">
-                <span class="emoji">📸</span>
-                ポートフォリオ参照ガイド
-            </a>
-        </div>
-    </div>
+<section id="makers">
+<h2>Makers</h2>
+<p class="small">Sorted by durability (丈夫で長持ち, ●●●●● = buy once). Price: <span class="nw">¥ budget</span> · <span class="nw">¥¥ mid</span> · <span class="nw">¥¥¥ upper-mid</span> · <span class="nw">¥¥¥¥ premium</span>. ※ = only at the 2nd venue. Tap a maker for models, prices, after-service and photos.</p>
+<div class="filters" role="group" aria-label="Filter by category">
+<button type="button" data-f="all" aria-pressed="true">All</button>
+<button type="button" data-f="sofa" aria-pressed="false">Sofa</button>
+<button type="button" data-f="dining" aria-pressed="false">Dining</button>
+<button type="button" data-f="bed" aria-pressed="false">Bed</button>
+<button type="button" data-f="counter" aria-pressed="false">Counter chairs</button>
+<button type="button" data-f="other" aria-pressed="false">Reading / side</button>
+</div>
+<h3 id="living">Living &amp; Dining</h3>
+<ul class="makers">
+<li class="maker" data-cats="bed counter dining other sofa">
+<a class="card" href="makers/hamamoto.html">
+<div class="row1"><span class="name">Hamamoto Kogei <span class="jp">浜本工芸</span></span><span class="price">¥¥¥</span></div>
+<div class="meta">Japan (Hiroshima) · Solid oak (楢), clean Japanese modern</div>
+<div class="meta">丈夫で長持ち <span class="dur" aria-label="durability 5 of 5">●●●●●<span class="off"></span></span></div>
+<div class="tags"><span class="tag">Sofa</span><span class="tag">Dining</span><span class="tag">Counter chair</span><span class="tag">Bed frame</span><span class="tag">Reading chair</span><span class="tag">Side table</span></div>
+</a></li>
+<li class="maker" data-cats="bed counter dining other sofa">
+<a class="card" href="makers/hirashima.html">
+<div class="row1"><span class="name">Hirashima ※ <span class="jp">ヒラシマ</span></span><span class="price">¥¥¥¥</span></div>
+<div class="meta">Japan (Yanagawa, Fukuoka; Okawa area) · Minimal walnut/oak, Italian-tinged</div>
+<div class="meta">丈夫で長持ち <span class="dur" aria-label="durability 5 of 5">●●●●●<span class="off"></span></span></div>
+<div class="tags"><span class="tag v2">※ 2nd venue</span><span class="tag">Sofa</span><span class="tag">Dining</span><span class="tag">Counter chair</span><span class="tag">Bed frame</span><span class="tag">Reading chair</span><span class="tag">Side table</span></div>
+</a></li>
+<li class="maker" data-cats="bed counter dining other sofa">
+<a class="card" href="makers/karimoku.html">
+<div class="row1"><span class="name">Karimoku <span class="jp">カリモク家具</span></span><span class="price">¥¥¥</span></div>
+<div class="meta">Japan (Kariya, Aichi) · Classic Japanese modern, oak-heavy</div>
+<div class="meta">丈夫で長持ち <span class="dur" aria-label="durability 5 of 5">●●●●●<span class="off"></span></span></div>
+<div class="tags"><span class="tag">Sofa</span><span class="tag">Dining</span><span class="tag">Counter chair</span><span class="tag">Bed frame</span><span class="tag">Mattress</span><span class="tag">Side table</span></div>
+</a></li>
+<li class="maker" data-cats="bed counter dining other sofa">
+<a class="card" href="makers/masterwal.html">
+<div class="row1"><span class="name">MASTERWAL ※ <span class="jp">マスターウォール</span></span><span class="price">¥¥¥¥</span></div>
+<div class="meta">Japan (Satoshō, Okayama) · Solid walnut, modern Scandinavian-inspired</div>
+<div class="meta">丈夫で長持ち <span class="dur" aria-label="durability 5 of 5">●●●●●<span class="off"></span></span></div>
+<div class="tags"><span class="tag v2">※ 2nd venue</span><span class="tag">Sofa</span><span class="tag">Dining</span><span class="tag">Counter chair</span><span class="tag">Bed frame</span><span class="tag">Mattress</span><span class="tag">Reading chair</span><span class="tag">Side table</span></div>
+</a></li>
+<li class="maker" data-cats="counter dining other sofa">
+<a class="card" href="makers/nagano-interior.html">
+<div class="row1"><span class="name">Nagano Interior ※ <span class="jp">ナガノインテリア</span></span><span class="price">¥¥¥</span></div>
+<div class="meta">Japan (Asakura, Fukuoka) · Solid-wood chairs, made to order</div>
+<div class="meta">丈夫で長持ち <span class="dur" aria-label="durability 5 of 5">●●●●●<span class="off"></span></span></div>
+<div class="tags"><span class="tag v2">※ 2nd venue</span><span class="tag">Sofa</span><span class="tag">Dining</span><span class="tag">Counter chair</span><span class="tag">Reading chair</span><span class="tag">Side table</span></div>
+</a></li>
+<li class="maker" data-cats="dining other sofa">
+<a class="card" href="makers/stressless.html">
+<div class="row1"><span class="name">Stressless (Ekornes) <span class="jp">ストレスレス（エコーネス）</span></span><span class="price">¥¥¥¥</span></div>
+<div class="meta">Norway (Sykkylven, west coast) · Norwegian ergonomic recliners</div>
+<div class="meta">丈夫で長持ち <span class="dur" aria-label="durability 5 of 5">●●●●●<span class="off"></span></span></div>
+<div class="tags"><span class="tag">Sofa</span><span class="tag">Dining</span><span class="tag">Reading chair</span></div>
+</a></li>
+<li class="maker" data-cats="counter dining other sofa">
+<a class="card" href="makers/fuji-furniture.html">
+<div class="row1"><span class="name">Fuji Furniture <span class="jp">冨士ファニチア</span></span><span class="price">¥¥¥¥</span></div>
+<div class="meta">Japan (Itano, Tokushima) · Nordic-minimal solid-wood designer pieces</div>
+<div class="meta">丈夫で長持ち <span class="dur" aria-label="durability 4 of 5">●●●●<span class="off">●</span></span></div>
+<div class="tags"><span class="tag">Sofa</span><span class="tag">Dining</span><span class="tag">Counter chair</span><span class="tag">Reading chair</span><span class="tag">Side table</span></div>
+</a></li>
+<li class="maker" data-cats="bed dining other sofa">
+<a class="card" href="makers/ligne-roset.html">
+<div class="row1"><span class="name">ligne roset <span class="jp">リーン・ロゼ</span></span><span class="price">¥¥¥¥</span></div>
+<div class="meta">France (east of Lyon); Japan items licence-made in Hiroshima · French contemporary designer upholstery</div>
+<div class="meta">丈夫で長持ち <span class="dur" aria-label="durability 4 of 5">●●●●<span class="off">●</span></span></div>
+<div class="tags"><span class="tag">Sofa</span><span class="tag">Dining</span><span class="tag">Bed frame</span><span class="tag">Reading chair</span><span class="tag">Side table</span></div>
+</a></li>
+<li class="maker" data-cats="counter dining sofa">
+<a class="card" href="makers/mikimoku.html">
+<div class="row1"><span class="name">Mikimoku <span class="jp">ミキモク</span></span><span class="price">¥–¥¥</span></div>
+<div class="meta">Japan (Shisō, Hyōgo) / Thailand factories · Simple wooden dining, value-priced</div>
+<div class="meta">丈夫で長持ち <span class="dur" aria-label="durability 3 of 5">●●●<span class="off">●●</span></span></div>
+<div class="tags"><span class="tag">Sofa</span><span class="tag">Dining</span><span class="tag">Counter chair</span></div>
+</a></li>
+<li class="maker" data-cats="counter dining other sofa">
+<a class="card" href="makers/moda-en-casa.html">
+<div class="row1"><span class="name">moda en casa <span class="jp">モーダ・エン・カーサ</span></span><span class="price">¥¥</span></div>
+<div class="meta">Japan (Tokyo, Minato); Danish-owned · Scandinavian-meets-European modern</div>
+<div class="meta">丈夫で長持ち <span class="dur" aria-label="durability 3 of 5">●●●<span class="off">●●</span></span></div>
+<div class="tags"><span class="tag">Sofa</span><span class="tag">Dining</span><span class="tag">Counter chair</span><span class="tag">Reading chair</span></div>
+</a></li>
+<li class="maker" data-cats="other sofa">
+<a class="card" href="makers/natuzzi-editions.html">
+<div class="row1"><span class="name">Natuzzi Editions <span class="jp">ナツッジ・エディションズ</span></span><span class="price">¥¥–¥¥¥</span></div>
+<div class="meta">Italy (Puglia, design); made in Natuzzi&#x27;s own Shanghai plant · Italian-designed modern motion sofas</div>
+<div class="meta">丈夫で長持ち <span class="dur" aria-label="durability 3 of 5">●●●<span class="off">●●</span></span></div>
+<div class="tags"><span class="tag">Sofa</span><span class="tag">Reading chair</span></div>
+</a></li>
+<li class="maker" data-cats="bed other sofa">
+<a class="card" href="makers/nicoletti-home.html">
+<div class="row1"><span class="name">Nicoletti Home <span class="jp">ニコレッティ・ホーム</span></span><span class="price">¥¥¥–¥¥¥¥</span></div>
+<div class="meta">Italy (Matera, Basilicata) · Italian leather sofas, bold colours</div>
+<div class="meta">丈夫で長持ち <span class="dur" aria-label="durability 3 of 5">●●●<span class="off">●●</span></span></div>
+<div class="tags"><span class="tag">Sofa</span><span class="tag">Bed frame</span><span class="tag">Reading chair</span></div>
+</a></li>
+<li class="maker" data-cats="dining other sofa">
+<a class="card" href="makers/sonoda.html">
+<div class="row1"><span class="name">Sonoda Sangyo (KUTSUROGI) <span class="jp">園田産業【寛】</span></span><span class="price">¥¥–¥¥¥</span></div>
+<div class="meta">Japan (Okawa, Fukuoka) · Okawa LD sets, solid-wood frames</div>
+<div class="meta">丈夫で長持ち <span class="dur" aria-label="durability 3 of 5">●●●<span class="off">●●</span></span></div>
+<div class="tags"><span class="tag">Sofa</span><span class="tag">Dining</span><span class="tag">Side table</span></div>
+</a></li>
+<li class="maker" data-cats="dining other sofa">
+<a class="card" href="makers/relax-form.html">
+<div class="row1"><span class="name">RELAX FORM (Seki Furniture) ※ <span class="jp">リラックスフォーム（関家具）</span></span><span class="price">¥¥</span></div>
+<div class="meta">Japan (Okawa, Fukuoka) – brand of Seki Kagu · Italian-design sofas, faux-leather fabric</div>
+<div class="meta">丈夫で長持ち <span class="dur" aria-label="durability 2 of 5">●●<span class="off">●●●</span></span></div>
+<div class="tags"><span class="tag v2">※ 2nd venue</span><span class="tag">Sofa</span><span class="tag">Dining</span><span class="tag">Reading chair</span><span class="tag">Side table</span></div>
+</a></li>
+<li class="maker" data-cats="dining">
+<a class="card" href="makers/shigiyama.html">
+<div class="row1"><span class="name">Shigiyama Furniture <span class="jp">シギヤマ家具工業</span></span><span class="price">¥–¥¥</span></div>
+<div class="meta">Japan (Chikugo, Fukuoka – Ōkawa area) / Vietnam &amp; China production · Affordable family furniture, modern</div>
+<div class="meta">丈夫で長持ち <span class="dur" aria-label="durability 2 of 5">●●<span class="off">●●●</span></span></div>
+<div class="tags"><span class="tag">Dining</span></div>
+</a></li>
+</ul>
+<h3 id="beds">Beds &amp; Mattresses</h3>
+<ul class="makers">
+<li class="maker" data-cats="bed">
+<a class="card" href="makers/nihon-bed.html">
+<div class="row1"><span class="name">Nihon Bed <span class="jp">日本ベッド</span></span><span class="price">¥¥¥–¥¥¥¥</span></div>
+<div class="meta">Japan (Tokyo; factory in Joso, Ibaraki) · Hotel-grade pocket-coil, understated luxury</div>
+<div class="meta">丈夫で長持ち <span class="dur" aria-label="durability 5 of 5">●●●●●<span class="off"></span></span></div>
+<div class="tags"><span class="tag">Bed frame</span><span class="tag">Mattress</span></div>
+</a></li>
+<li class="maker" data-cats="bed">
+<a class="card" href="makers/france-bed.html">
+<div class="row1"><span class="name">France Bed <span class="jp">フランスベッド</span></span><span class="price">¥¥–¥¥¥</span></div>
+<div class="meta">Japan (Tokyo; factories in Akishima-Tokyo, Kakegawa-Shizuoka, Tsu-Mie) · Firm, airy continuous-spring, made in Japan</div>
+<div class="meta">丈夫で長持ち <span class="dur" aria-label="durability 4 of 5">●●●●<span class="off">●</span></span></div>
+<div class="tags"><span class="tag">Bed frame</span><span class="tag">Mattress</span></div>
+</a></li>
+<li class="maker" data-cats="bed">
+<a class="card" href="makers/paramount-bed.html">
+<div class="row1"><span class="name">Paramount Bed ※ <span class="jp">パラマウントベッド</span></span><span class="price">¥¥¥</span></div>
+<div class="meta">Japan (Tokyo; factory in Sammu, Chiba) · Medical-grade smart electric beds</div>
+<div class="meta">丈夫で長持ち <span class="dur" aria-label="durability 4 of 5">●●●●<span class="off">●</span></span></div>
+<div class="tags"><span class="tag v2">※ 2nd venue</span><span class="tag">Bed frame</span><span class="tag">Mattress</span></div>
+</a></li>
+<li class="maker" data-cats="bed">
+<a class="card" href="makers/sealy.html">
+<div class="row1"><span class="name">Sealy (Japan: Sleep Select) <span class="jp">シーリー（スリープセレクト）</span></span><span class="price">¥¥–¥¥¥¥</span></div>
+<div class="meta">USA brand; made in Japan (Toyokawa, Aichi) · Firm hotel-standard coil mattresses</div>
+<div class="meta">丈夫で長持ち <span class="dur" aria-label="durability 4 of 5">●●●●<span class="off">●</span></span></div>
+<div class="tags"><span class="tag">Bed frame</span><span class="tag">Mattress</span></div>
+</a></li>
+<li class="maker" data-cats="bed">
+<a class="card" href="makers/simmons.html">
+<div class="row1"><span class="name">Simmons (Japan) <span class="jp">シモンズ</span></span><span class="price">¥¥¥–¥¥¥¥</span></div>
+<div class="meta">Japan (Fuji-Oyama, Shizuoka factory); US brand · Classic hotel pocket-coil, Beautyrest</div>
+<div class="meta">丈夫で長持ち <span class="dur" aria-label="durability 4 of 5">●●●●<span class="off">●</span></span></div>
+<div class="tags"><span class="tag">Bed frame</span><span class="tag">Mattress</span></div>
+</a></li>
+<li class="maker" data-cats="bed">
+<a class="card" href="makers/slumberland.html">
+<div class="row1"><span class="name">Slumberland (Japan: France Bed) ※ <span class="jp">スランバーランド（フランスベッド）</span></span><span class="price">¥¥¥–¥¥¥¥</span></div>
+<div class="meta">UK brand; made in Japan by France Bed · British royal-warrant traditional spring</div>
+<div class="meta">丈夫で長持ち <span class="dur" aria-label="durability 4 of 5">●●●●<span class="off">●</span></span></div>
+<div class="tags"><span class="tag v2">※ 2nd venue</span><span class="tag">Bed frame</span><span class="tag">Mattress</span></div>
+</a></li>
+<li class="maker" data-cats="bed">
+<a class="card" href="makers/tempur.html">
+<div class="row1"><span class="name">Tempur <span class="jp">テンピュール</span></span><span class="price">¥¥¥</span></div>
+<div class="meta">Denmark (mattresses); bed frames made in China · Dense memory foam, hug-like support</div>
+<div class="meta">丈夫で長持ち <span class="dur" aria-label="durability 4 of 5">●●●●<span class="off">●</span></span></div>
+<div class="tags"><span class="tag">Bed frame</span><span class="tag">Mattress</span></div>
+</a></li>
+<li class="maker" data-cats="bed">
+<a class="card" href="makers/air-nishikawa.html">
+<div class="row1"><span class="name">AiR by Nishikawa ※ <span class="jp">西川 エアー［AiR］</span></span><span class="price">¥¥–¥¥¥</span></div>
+<div class="meta">Japan (Tokyo); made in Japan · Sculpted foam posture mattresses</div>
+<div class="meta">丈夫で長持ち <span class="dur" aria-label="durability 3 of 5">●●●<span class="off">●●</span></span></div>
+<div class="tags"><span class="tag v2">※ 2nd venue</span><span class="tag">Mattress</span></div>
+</a></li>
+<li class="maker" data-cats="bed">
+<a class="card" href="makers/king-koil.html">
+<div class="row1"><span class="name">King Koil (Japan: Dreambed) <span class="jp">キングコイル（ドリームベッド）</span></span><span class="price">¥¥¥–¥¥¥¥</span></div>
+<div class="meta">USA brand; made in Japan (Hiroshima) by Dreambed · Plush natural-material layered pocket coil</div>
+<div class="meta">丈夫で長持ち <span class="dur" aria-label="durability 3 of 5">●●●<span class="off">●●</span></span></div>
+<div class="tags"><span class="tag">Bed frame</span><span class="tag">Mattress</span></div>
+</a></li>
+<li class="maker" data-cats="bed">
+<a class="card" href="makers/serta.html">
+<div class="row1"><span class="name">Serta (Japan: Dreambed) <span class="jp">サータ（ドリームベッド）</span></span><span class="price">¥¥–¥¥¥¥</span></div>
+<div class="meta">USA brand; made in Japan (Hiroshima) by Dreambed · US hotel-style pocket-coil mattresses</div>
+<div class="meta">丈夫で長持ち <span class="dur" aria-label="durability 3 of 5">●●●<span class="off">●●</span></span></div>
+<div class="tags"><span class="tag">Bed frame</span><span class="tag">Mattress</span></div>
+</a></li>
+<li class="maker" data-cats="bed">
+<a class="card" href="makers/tokyo-bed.html">
+<div class="row1"><span class="name">Tokyo Bed <span class="jp">東京ベッド</span></span><span class="price">¥¥–¥¥¥</span></div>
+<div class="meta">Japan (Tokyo; made at France Bed&#x27;s Tokyo factory since 2024) · Solid Japanese pocket-coil, mid-price</div>
+<div class="meta">丈夫で長持ち <span class="dur" aria-label="durability 3 of 5">●●●<span class="off">●●</span></span></div>
+<div class="tags"><span class="tag">Bed frame</span><span class="tag">Mattress</span></div>
+</a></li>
+</ul>
+<p id="nomatch" class="small" hidden>No makers in this category.</p>
+</section>
+
+<section id="checklist">
+<h2>On the floor: what to check</h2>
+<p class="small">How to use this: shortlist 2–3 makers per category above, walk to them first, then use these checks and ask the questions in Japanese.</p>
+
+<details open><summary>Wood furniture (dining, frames)</summary><div><ul>
+<li><b>無垢 (solid wood)</b>, not 突板 (veneer) or プリント (printed). Solid wood can be sanded and refinished.</li>
+<li><b>Oil finish (オイル仕上げ)</b> is repairable at home. Urethane (ウレタン塗装) resists stains but is harder to fix.</li>
+<li><b>Joinery:</b> chairs should use mortise-and-tenon (ほぞ組み), not just screws. Wobble the chair.</li>
+<li>Table top thickness and whether the legs can be removed for moving.</li>
+</ul>
+<div class="ask"><b>無垢材ですか？突板ですか？</b>Is this solid wood or veneer?</div>
+<div class="ask"><b>塗装はオイルですか、ウレタンですか？</b>Oil or urethane finish?</div>
+</div></details>
+
+<details><summary>Sofas &amp; reading chairs</summary><div><ul>
+<li>Springs: <b>Sバネ</b> or <b>ポケットコイル</b>? Ask the seat foam density (ウレタン密度).</li>
+<li>Removable covers (カバーリング) are a plus.</li>
+<li><b>Avoid 合皮 / PUレザー</b> (synthetic leather): it peels in 3–5 years. Full-grain leather (本革) ages well.</li>
+<li>Sit for 5+ minutes; check seat depth with your back against the cushion.</li>
+</ul>
+<div class="ask"><b>中のバネとウレタンの密度を教えてください。</b>What springs and foam density are inside?</div>
+<div class="ask"><b>修理・張り替えは何年後でも対応できますか？</b>Can you repair or reupholster it even years later?</div>
+</div></details>
+
+<details><summary>Counter chairs / stools</summary><div><ul>
+<li>Measure your counter height first. Seat height ≈ counter height − 25–30 cm (e.g. 90 cm counter → 60–65 cm seat).</li>
+<li>Footrest height and a rung that won't wear through; swivel/lift mechanisms add failure points.</li>
+<li>Solid-wood frames with ほぞ組み outlast steel tube with welded joints.</li>
+</ul>
+<div class="ask"><b>座面の高さは何センチですか？カウンター高さ○cmに合いますか？</b>What's the seat height? Does it suit a ○cm counter?</div>
+</div></details>
+
+<details><summary>Mattress &amp; bed</summary><div><ul>
+<li>Pocket coils (ポケットコイル): more coils (コイル数) is better. High-density continuous springs (高密度連続スプリング) resist sagging.</li>
+<li>Double-sided (両面仕様) mattresses wear more evenly.</li>
+<li><b>Warranty:</b> years (保証年数) and whether sagging (へたり) is covered, and from what depth.</li>
+<li>Frame: solid wood (無垢) or steel slats, not particleboard (パーティクルボード).</li>
+<li>Lie 10+ minutes in your normal sleeping position. Try the free Dearfit AI mattress fitting first.</li>
+</ul>
+<div class="ask"><b>保証は何年ですか？へたりも保証対象ですか？何センチからですか？</b>How many years' warranty? Does it cover sagging, and from how many cm?</div>
+<div class="ask"><b>コイル数とウレタンの密度は？</b>Coil count and foam density?</div>
+</div></details>
+
+<details><summary>Before you pay</summary><div><ul>
+<li>Show competitor quotes: they promise to beat them.</li>
+<li>Confirm delivery date, free storage (up to 1 year), and that old furniture is taken away.</li>
+<li>Get maker warranty <i>and</i> fair warranty terms in writing.</li>
+</ul>
+<div class="ask"><b>メーカー保証と会場の保証、両方書面でいただけますか？</b>Can I get both the maker and fair warranty in writing?</div>
+</div></details>
+</section>
+
+<script>
+// Category filter: progressive enhancement; without JS every maker is shown.
+(function () {
+  var btns = document.querySelectorAll('.filters button');
+  var cards = document.querySelectorAll('.maker');
+  btns.forEach(function (b) {
+    b.addEventListener('click', function () {
+      var f = b.dataset.f, shown = 0;
+      btns.forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+      cards.forEach(function (c) {
+        var ok = f === 'all' || c.dataset.cats.split(' ').indexOf(f) !== -1;
+        c.hidden = !ok; if (ok) shown++;
+      });
+      document.querySelectorAll('ul.makers').forEach(function (ul) {
+        var any = ul.querySelector('.maker:not([hidden])');
+        ul.hidden = !any; ul.previousElementSibling.hidden = !any;
+      });
+      document.getElementById('nomatch').hidden = shown > 0;
+    });
+  });
+})();
+</script>
+</main>
+<footer>
+  <p>Personal notes for the 家具メッセバザール at Makuhari Messe, Dec 2026. Prices are rough guides, not quotes; durability scores are our own judgment. Product photos are hotlinked from each maker's official site and remain theirs.</p>
+  <a href="archive/house-builders/index.html">Archive: house builders</a>
+</footer>
 </body>
 </html>
