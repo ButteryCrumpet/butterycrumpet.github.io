@@ -124,3 +124,8 @@ footer a{display:inline-block;padding:6px 0}
 .lh .jp{font-size:13px;margin-left:6px}
 .tags{display:flex;flex-wrap:wrap;gap:4px;margin-top:2px}
 .tag{font-size:12px;padding:1px 8px;border-radius:999px;background:var(--surf);color:var(--muted)}
+.sort{display:flex;align-items:center;gap:6px;margin-top:14px;flex-wrap:wrap}
+.sort span{font-size:14px;color:var(--muted);margin-right:2px}
+.sort button{font:inherit;font-size:15px;min-height:40px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.sort button[aria-pressed="true"]{background:var(--walnut);border-color:var(--walnut);color:#fff;font-weight:700}
+.sec.first{border-top:0;margin-top:0;padding-top:0}
